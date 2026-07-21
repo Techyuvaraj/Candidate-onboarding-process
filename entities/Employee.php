@@ -55,44 +55,44 @@ class Employee extends Candidate
             SETTERS
     =========================== */
 
-    public function setEmpId($emp_id)
+    public function setEmpId($_emp_id)
     {
-        $this->employee_id = $emp_id;
+        $this->employee_id = $_emp_id;
     }
 
-    public function setEmployeeType($employee_type)
+    public function setEmployeeType($_employee_type)
     {
-        $this->employee_type = $employee_type;
+        $this->employee_type = $_employee_type;
     }
 
-    public function setEmpDepartment($department)
+    public function setEmpDepartment($_department)
     {
-        $this->department = $department;
+        $this->department = $_department;
     }
 
-    public function setEmpDesignation($designation)
+    public function setEmpDesignation($_designation)
     {
-        $this->designation = $designation;
+        $this->designation = $_designation;
     }
 
-    public function setSalary($salary)
+    public function setSalary($_salary)
     {
-        $this->salary = $salary;
+        $this->salary = $_salary;
     }
 
-    public function setWorkingHours($working_hours)
+    public function setWorkingHours($_working_hours)
     {
-        $this->working_hours = $working_hours;
+        $this->working_hours = $_working_hours;
     }
 
-    public function setHourlyRate($hourly_rate)
+    public function setHourlyRate($_hourly_rate)
     {
-        $this->hourly_rate = $hourly_rate;
+        $this->hourly_rate = $_hourly_rate;
     }
 
-    public function setBankAccountNumber($bank_account_number)
+    public function setBankAccountNumber($_bank_account_number)
     {
-        $this->bank_account_number = $bank_account_number;
+        $this->bank_account_number = $_bank_account_number;
     }
 
     /* ==========================

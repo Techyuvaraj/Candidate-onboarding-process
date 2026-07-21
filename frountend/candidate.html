@@ -2,40 +2,45 @@
 <html>
 
 <head>
-
-<title>Candidate</title>
-
-<link rel="stylesheet" href="css/style.css">
-
+    <title>Candidate Registration</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
 <div class="container">
 
-<h1>Candidate Registration</h1>
+    <h1>Candidate Registration</h1>
 
-<form>
+    <input type="text" id="cid" placeholder="Candidate ID"><br><br>
 
-<input type="text" placeholder="Candidate ID"><br><br>
+    <input type="text" id="name" placeholder="Name"><br><br>
 
-<input type="text" placeholder="Name"><br><br>
+    <input type="number" id="age" placeholder="Age"><br><br>
 
-<input type="number" placeholder="Age"><br><br>
+    <input type="email" id="email" placeholder="Email"><br><br>
 
-<input type="email" placeholder="Email"><br><br>
+    <input type="text" id="contact" placeholder="Contact"><br><br>
 
-<input type="text" placeholder="Contact"><br><br>
+    <input type="text" id="alternative_number" placeholder="Alternative Number"><br><br>
 
-<input type="text" placeholder="Alternative Number"><br><br>
+    <input type="text" id="pan_number" placeholder="PAN Number"><br><br>
 
-<input type="text" placeholder="PAN Number"><br><br>
+    <button onclick="addCandidate()">Add</button>
 
-<button>Add Candidate</button>
+    <button onclick="updateCandidate()">Update</button>
 
-</form>
+    <button onclick="deleteCandidate()">Delete</button>
+
+    <button onclick="getCandidates()">View All</button>
+
+    <hr>
+
+    <div id="result"></div>
 
 </div>
+
+<script src="js/candidate.js"></script>
 
 </body>
 

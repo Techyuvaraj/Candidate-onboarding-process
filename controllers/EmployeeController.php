@@ -85,6 +85,25 @@ class EmployeeController
         }
     }
 
+    // SOFT DELETE
+    public function softDelete($_employee_id)
+    {
+        if ($this->employeeModel->softDeleteEmployee($_employee_id)) {
+
+            echo json_encode([
+                "status" => true,
+                "message" => "Employee deleted successfully."
+            ]);
+
+        } else {
+
+            echo json_encode([
+                "status" => false,
+                "message" => "Delete failed."
+            ]);
+        }
+    }
+
     // DELETE
     public function deleteEmployee($employee_id)
     {

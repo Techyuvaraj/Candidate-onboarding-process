@@ -90,6 +90,14 @@ class CandidateModel
         ]);
     }
 
+     // Soft Delete
+    public function softDeleteCandidate($cid)
+    {
+        $stmt = $this->conn->prepare("UPDATE candidates SET is_deleted = 1 WHERE cid=:cid");
+
+        return $stmt->execute([":cid"=>$cid]);
+    }
+
     public function deleteCandidate($cid)
     {
         $stmt=$this->conn->prepare("DELETE FROM candidates WHERE cid=:cid");

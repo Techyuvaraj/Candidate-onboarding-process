@@ -106,6 +106,13 @@ class EmployeeModel
         ]);
     }
 
+     public function softDeleteEmployee($_employee_id)
+    {
+        $stmt = $this->conn->prepare("UPDATE employees SET is_deleted = 1 WHERE employee_id = :employee_id");
+
+        return $stmt->execute([":employee_id" => $_employee_id]);
+    }
+
     // Delete Employee
     public function deleteEmployee($employee_id)
     {

@@ -2,9 +2,11 @@
 
 require_once "Models/CandidateModel.php";
 require_once "entities/Candidate.php";
+require_once "trait/ResponceTrait.php";
 
 class CandidateController
 {
+    use ResponseTrait;
     private $candidateModel;
 
     public function __construct()
@@ -72,6 +74,26 @@ class CandidateController
             "Candidate Updated Successfully" :
             "Candidate Update Failed"
         ]);
+    }
+
+
+
+     public function softDelete($cid)
+    {
+        if ($this->candidateModel->softDeleteCandidate($cid)) {
+
+            echo json_encode([
+                "status" => true,
+                "message" => "Candidate deleted successfully."
+            ]);
+
+        } else {
+
+            echo json_encode([
+                "status" => false,
+                "message" => "Delete failed."
+            ]);
+        }
     }
 
     // DELETE

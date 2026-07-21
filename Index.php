@@ -31,14 +31,16 @@ $router->add("GET", "/candidates", [$candidate, "index"]);
 $router->add("GET", "/candidates/{id}", [$candidate, "show"]);
 $router->add("POST", "/candidates", [$candidate, "store"]);
 $router->add("PUT", "/candidates/{id}", [$candidate, "update"]);
-$router->add("DELETE", "/candidates/{id}", [$candidate, "destroy"]);
+//$router->add("DELETE", "/candidates/{id}", [$candidate, "destroy"]);
+$router->add("DELETE","/candidates/{id}",[$candidate,"softDelete"]);
 
 /* ---------------- Employee Routes ---------------- */
 
-$router->add("GET", "/employees", [EmployeeController::class, "egetEmployes"]);
+$router->add("GET", "/employees", [EmployeeController::class, "getEmployes"]);
 $router->add("GET", "/employees/{id}", [EmployeeController::class, "getEmployee"]);
 $router->add("POST", "/employees", [EmployeeController::class, "createEmployee"]);
 $router->add("PUT", "/employees/{id}", [EmployeeController::class, "updateEmployee"]);
-$router->add("DELETE", "/employees/{id}", [EmployeeController::class, "deleteEmployee"]);
+//$router->add("DELETE", "/employees/{id}", [EmployeeController::class, "deleteEmployee"]);
+$router->add("DELETE","/employees/{id}",[EmployeeController::class,"softDelete"]);
 
 $router->dispatch($method, $path);

@@ -2,52 +2,54 @@
 <html>
 
 <head>
-
-<title>Employee</title>
-
-<link rel="stylesheet" href="css/style.css">
-
+    <title>Employee Registration</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
 <div class="container">
 
-<h1>Employee Registration</h1>
+    <h1>Employee Registration</h1>
 
-<form>
+    <input type="text" id="emp_id" placeholder="Employee ID"><br><br>
 
-<input type="text" placeholder="Employee ID"><br><br>
+    <input type="text" id="candidate_id" placeholder="Candidate ID"><br><br>
 
-<input type="text" placeholder="Candidate ID"><br><br>
+    <select id="employee_type">
+        <option value="Full Time">Full Time</option>
+        <option value="Part Time">Part Time</option>
+    </select>
 
-<select>
+    <br><br>
 
-<option>Full Time</option>
+    <input type="text" id="department" placeholder="Department"><br><br>
 
-<option>Part Time</option>
+    <input type="text" id="designation" placeholder="Designation"><br><br>
 
-</select>
+    <input type="number" id="salary" placeholder="Salary"><br><br>
 
-<br><br>
+    <input type="number" id="working_hours" placeholder="Working Hours"><br><br>
 
-<input type="text" placeholder="Department"><br><br>
+    <input type="number" id="hourly_rate" placeholder="Hourly Rate"><br><br>
 
-<input type="text" placeholder="Designation"><br><br>
+    <input type="text" id="bank_account_number" placeholder="Bank Account Number"><br><br>
 
-<input type="number" placeholder="Salary"><br><br>
+    <button onclick="addEmployee()">Add</button>
 
-<input type="number" placeholder="Working Hours"><br><br>
+    <button onclick="updateEmployee()">Update</button>
 
-<input type="number" placeholder="Hourly Rate"><br><br>
+    <button onclick="deleteEmployee()">Delete</button>
 
-<input type="text" placeholder="Bank Account Number"><br><br>
+    <button onclick="getEmployees()">View All</button>
 
-<button>Add Employee</button>
+    <hr>
 
-</form>
+    <div id="result"></div>
 
 </div>
+
+<script src="js/employee.js"></script>
 
 </body>
 
